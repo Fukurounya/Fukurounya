@@ -19,7 +19,7 @@ Perhaps you can’t tell the difference between me and my alter ego that after a
 Think of it like I’m living on this Earth as her  <br>
   ![](https://img.shields.io/badge/We%20two%20sides%20from%20the%20same%20fate,%20two%20fates%20from%20the%20same%20side.-white)  <br>
 > If you really need to distinguish between us in context: 
-> the middle name “Saku” will refer to her, who is far away on EmpSky, while “Kura” will refer to me, the one writhed this you’re reading. <br>
+> the middle name “Saku” will refer to her, who is far away on EmpSky, while “Kura” will refer to me, the one wrote this you’re reading. <br>
 <br>
 
 - learning **Java** & JS  <br>
